@@ -134,7 +134,3 @@ For the full list of 63 pinned packages, see [requirements.txt](requirements.txt
 
 ---
 
-## Author
-
-Sudha Manchikanti  
-Applications of Machine Learning — Assignment 6
